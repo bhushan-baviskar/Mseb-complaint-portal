@@ -6,6 +6,16 @@ body {
   background-color: black;
   font-family: "Poppins", sans-serif;
 }
+
+header {
+  display: flexbox; 
+  display-items: center; }
+header h1 p {
+  align-items: center;
+  font-size: 25px;
+  
+}
+
 .navbar {
   background-color: #aacc00;
   position: fixed;
